@@ -4,4 +4,4 @@ Welcome to the giki-cli wiki!
 
 # Screen playback
 
-[![asciicast](https://asciinema.org/a/iwhOsmzJbz4BU1ErYmPCvUOHB.svg)](https://asciinema.org/a/iwhOsmzJbz4BU1ErYmPCvUOHB)
+[![asciicast](https://asciinema.org/a/XuxerHEeklXxY7y5o3h3uL5sJ.svg)](https://asciinema.org/a/XuxerHEeklXxY7y5o3h3uL5sJ)
